@@ -30,7 +30,7 @@
 ::-webkit-scrollbar-thumb {
     height: 0px;
     background-color: var(--color_text_3);
-    border-radius: 6px;
+    border-radius: 0px;
 }
 
 ::-webkit-scrollbar-corner {
@@ -39,6 +39,32 @@
 
 ::-webkit-resizer {
     background-color: #ffffff00;
+}
+
+.btn-primary{
+    color: var(--color_block_1);
+    background-color: var(--color_text_3);
+    border-color: var(--color_text_3);
+}
+
+.form-control{
+    border: 1px solid var(--color_text_2);
+    border-radius: 0rem;
+}
+
+.form-control:focus {
+    border-color: var(--color_text_3);
+    outline: 0;
+    box-shadow: 0 0 0 0.08rem var(--color_text_3);
+}
+
+.btn{
+    border-radius: 0;
+}
+
+.btn-primary:hover{
+    background-color: var(--color_text_3);
+    border-color: var(--color_text_3);
 }
 
 body {
@@ -194,6 +220,12 @@ body {
     text-align: center;
     font-weight: bold !important;
     color: #4e4e4e;
+}
+
+.global_hello_select{
+    border: 1px solid var(--color_text_3);
+    color: var(--color_text_1);
+    border-radius: 0;
 }
 
 .home_rector_photo {
@@ -412,6 +444,7 @@ body {
 }
 
 .footer_menu_block>a {
+    display: block;
     color: var(--color_text_2);
     font-size: 14px;
     font-style: italic;
