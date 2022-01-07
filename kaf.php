@@ -29,7 +29,7 @@
         </div>
     </div>
 
-    <div class="big_menu" style="background-image: url(https://donnu.ru/public/facult/phys/kt/img/kaf_kt.png);">
+    <div class="big_menu" style="background-image: url(images/kaf_kt.png);">
         <div class="container_big_menu" style="background-color: rgb(116 77 49 / 70%);">
             <div class="container container_body_big_menu">
                 <h1>Кафедра компьютерных технологий</h1>
