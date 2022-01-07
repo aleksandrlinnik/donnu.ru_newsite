@@ -1,0 +1,432 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&display=swap');
+:root {
+    --color_text_1: #000;
+    --color_text_2: #706D6D;
+    --color_text_3: #3D4D74;
+    --color_block_1: #fff;
+    --color_block_2: #F4F7FD;
+    --color_block_3: #323538;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-button {
+    height: 0px;
+    width: 0px;
+    background-color: #ffffff00;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #ffffff00;
+}
+
+::-webkit-scrollbar-track-piece {
+    background-color: #ffffff00;
+}
+
+::-webkit-scrollbar-thumb {
+    height: 0px;
+    background-color: var(--color_text_3);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-corner {
+    background-color: #ffffff00;
+}
+
+::-webkit-resizer {
+    background-color: #ffffff00;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--color_text_1);
+    font-size: 16px;
+}
+
+.top_panel {
+    width: 100%;
+    padding: 12px 0;
+    background-color: var(--color_block_2);
+    color: var(--color_text_2);
+    font-size: 12px;
+}
+
+.top_panel_menu>a {
+    display: inline-block;
+    margin-right: 15px;
+    color: var(--color_text_2);
+    text-decoration: none;
+    transition: .2s;
+}
+
+.top_panel_menu>a:hover {
+    color: var(--color_text_1);
+}
+
+.top_panel_funcion {
+    font-weight: bold;
+    text-align: right;
+}
+
+.top_panel_funcion>.block {
+    display: inline-block;
+    width: 20px;
+}
+
+.top_panel_funcion>a,
+.top_panel_funcion>a:hover {
+    text-decoration: none;
+    color: var(--color_text_2);
+    margin-left: 3px;
+}
+
+.top_panel_funcion>a>.funcion {
+    color: var(--color_text_1);
+}
+
+.menu_main {
+    width: 100%;
+    background-color: var(--color_block_1);
+    color: var(--color_text_3);
+}
+
+.menu_main_header {
+    width: 280px;
+    height: 100px;
+}
+
+.menu_main_logo {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    margin-right: 5px;
+    background-image: url(../images/emblem.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.menu_main_name {
+    display: inline-block;
+    word-wrap: break-word;
+    text-transform: uppercase;
+    vertical-align: top;
+    margin-top: 10px;
+    color: var(--color_text_2);
+    font-size: 18px;
+}
+
+.home_slider {
+    width: 100%;
+    background-color: var(--color_block_2);
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.home_slider_main>.item {
+    display: none;
+    width: 100%;
+}
+
+.home_slider_main>.showing {
+    display: block;
+}
+
+.home_slider_list {
+    overflow-y: scroll;
+}
+
+@media (min-width: 0px) {
+    .home_slider_list {
+        display: none;
+    }
+}
+
+@media (min-width: 768px) {
+    .home_slider_list {
+        display: block;
+    }
+}
+
+.home_slider_list>.item_list {
+    box-sizing: border-box;
+    width: 100%;
+    display: inline-block;
+    margin: 5px 0;
+    filter: grayscale(50%) contrast(50%);
+    -webkit-filter: grayscale(50%) contrast(50%);
+}
+
+.home_slider_list>.showing {
+    /* border: 2px solid var(--color_block_3); */
+    filter: grayscale(0%) contrast(100%);
+    -webkit-filter: grayscale(0%) contrast(100%);
+}
+
+.global_block {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin: 15px auto;
+    background-color: var(--color_block_2);
+    border-radius: 5px;
+}
+
+.global_block>h5 {
+    color: var(--color_text_3);
+    font-weight: bold;
+}
+
+.global_hello_block {
+    height: 48px;
+    margin: 15px auto;
+    position: relative;
+}
+
+.global_hello_block>.lang {
+    position: absolute;
+    width: 100%;
+    display: none;
+    text-align: center;
+    font-weight: bold !important;
+    color: #4e4e4e;
+}
+
+.home_rector_photo {
+    width: 100%;
+    height: auto;
+}
+
+.home_rector_photo>img {
+    width: 100%;
+    height: auto;
+}
+
+.home_rector_info {
+    margin: 15px auto;
+    padding-right: 30px;
+}
+
+.home_aboutUniversity_button {
+    display: block;
+    width: 100%;
+    margin: 15px auto;
+    text-decoration: none;
+    background-color: var(--color_block_1);
+    border: 2px solid var(--color_text_3);
+    color: var(--color_text_1);
+    text-align: center;
+    box-sizing: border-box;
+    padding: 5px;
+    transition: 0.2s;
+}
+
+.home_aboutUniversity_button:hover {
+    text-decoration: none;
+    color: var(--color_text_1);
+    background-color: var(--color_block_2);
+}
+
+.home_aboutUniversity_button>.bi {
+    color: var(--color_text_3);
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+.home_big_menu {
+    background-color: var(--color_block_2);
+    margin: 15px auto;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.home_big_menu>.container>.row>div>h5 {
+    color: var(--color_text_3);
+    font-weight: bold;
+}
+
+.home_big_menu_button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    text-decoration: none;
+    background-color: var(--color_block_1);
+    border: 2px solid var(--color_text_3);
+    color: var(--color_text_1);
+    text-align: center;
+    box-sizing: border-box;
+    padding: 5px;
+    transition: 0.2s;
+}
+
+.home_big_menu_button:hover {
+    text-decoration: none;
+    color: var(--color_text_1);
+    background-color: var(--color_block_2);
+}
+
+.home_big_menu_button>.bi {
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 5px;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--color_text_3);
+}
+
+.home_facultet_list {
+    display: flex;
+    box-sizing: border-box;
+    padding: 5px;
+    align-items: center;
+    width: 100%;
+    min-height: 95px;
+    margin: 15px auto;
+    text-decoration: none;
+    background-color: var(--color_block_1);
+    color: var(--color_text_1);
+    font-size: 14px;
+}
+
+.home_facultet_list:hover {
+    text-decoration: none;
+    color: var(--color_text_1);
+}
+
+.home_facultet_list>.home_facultet_list_img {
+    width: 70px;
+    height: auto;
+    margin-right: 5px;
+    filter: grayscale(100%);
+    -webkit-filter: grayscale(100%);
+    transition: 0.2s;
+}
+
+.home_facultet_list:hover .home_facultet_list_img {
+    filter: grayscale(0%);
+    -webkit-filter: grayscale(0%);
+}
+
+.home_podrazdeleniya_list {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 5px;
+    font-size: 14px;
+    margin: 0px auto;
+    text-decoration: none;
+    background-color: var(--color_block_2);
+    color: var(--color_text_1);
+    transition: 0.2s;
+}
+
+.home_podrazdeleniya_list:hover {
+    text-decoration: none;
+    background-color: var(--color_block_1);
+    color: var(--color_text_1);
+}
+
+.home_news_block {
+    display: block;
+    font-size: 14px;
+    text-decoration: none;
+    box-sizing: border-box;
+    padding: 5px;
+}
+
+.home_news_block:hover {
+    text-decoration: none;
+    background-color: var(--color_block_1);
+}
+
+.home_news_block>.title {
+    color: var(--color_text_3);
+}
+
+.home_news_block>.date {
+    margin-top: 5px;
+    color: var(--color_text_2);
+    font-size: 12px;
+}
+
+.home_partner_img {
+    width: 100%;
+    height: auto;
+    filter: grayscale(100%);
+    -webkit-filter: grayscale(100%);
+    transition: 0.2s;
+}
+
+.home_partner_img:hover {
+    filter: grayscale(0%);
+    -webkit-filter: grayscale(0%);
+}
+
+.footer {
+    background-color: var(--color_block_3);
+    box-sizing: border-box;
+    padding: 60px 15px;
+}
+
+.footer_info {
+    color: var(--color_block_1);
+    text-align: center;
+}
+
+.footer_info>img {
+    width: 80px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.footer_info>.name>h2 {
+    font-size: 12px;
+}
+
+.footer_info>.name>h1 {
+    font-size: 16px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.footer_info>.info {
+    font-size: 12px;
+    text-align: left;
+    font-style: italic;
+}
+
+.footer_menu_block {
+    margin-bottom: 15px;
+}
+
+.footer_menu_block>h1 {
+    color: var(--color_block_1);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.footer_menu_block>a {
+    color: var(--color_text_2);
+    font-size: 14px;
+    font-style: italic;
+    transition: 0.2s;
+    text-decoration: none;
+}
+
+.footer_menu_block>a:hover {
+    color: var(--color_block_1);
+    text-decoration: none;
+}
+
+.footer_copyright {
+    margin-top: 30px;
+    color: var(--color_text_2);
+    text-align: center;
+    font-size: 12px;
+}
