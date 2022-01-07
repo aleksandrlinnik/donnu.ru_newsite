@@ -21,10 +21,10 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-9 h-100 home_slider_main">
-                    <img class="item" src="http://donnu.ru/public/slides/nikonov.jpg" alt="1">
-                    <img class="item" src="http://donnu.ru/public/slides/abituruent_2021.jpg" alt="2">
-                    <img class="item" src="http://donnu.ru/public/slides/180719.jpg" alt="3">
-                    <img class="item" src="http://donnu.ru/public/slides/russdonbass21.jpg" alt="4">
+                    <a href=""><img class="item" src="http://donnu.ru/public/slides/nikonov.jpg" alt="1"></a>
+                    <a href=""><img class="item" src="http://donnu.ru/public/slides/abituruent_2021.jpg" alt="2"></a>
+                    <a href=""><img class="item" src="http://donnu.ru/public/slides/180719.jpg" alt="3"></a>
+                    <a href=""><img class="item" src="http://donnu.ru/public/slides/russdonbass21.jpg" alt="4"></a>
                 </div>
                 <div class="col-md-3">
                     <div class="home_slider_list">
@@ -138,49 +138,49 @@
                     <h5>Факультеты и институты</h5>
                     <div class="row">
                         <div class="col-md-6">
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Факультет математики и информационных технологий
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-1.png" alt=""> Факультет математики и информационных технологий
                             </a>
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Филологический факультет
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-3.png" alt=""> Филологический факультет
                             </a>
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Учетно-финансовый факультет
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-5.png" alt=""> Учетно-финансовый факультет
                             </a>
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Исторический факультет
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-7.png" alt=""> Исторический факультет
                             </a>
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Экономический факультет
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-9.png" alt=""> Экономический факультет
                             </a>
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Биологический факультет
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-11.png" alt=""> Биологический факультет
                             </a>
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Международный факультет
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-13.png" alt=""> Международный факультет
                             </a>
                         </div>
                         <div class="col-md-6">
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Физико-технический факультет
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-2.png" alt=""> Физико-технический факультет
                             </a>
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Юридический факультет
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-4.png" alt=""> Юридический факультет
                             </a>
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Химический факультет
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-6.png" alt=""> Химический факультет
                             </a>
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Факультет иностранных языков
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-8.png" alt=""> Факультет иностранных языков
                             </a>
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Факультет дополнительного и профессионального образования
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-10.png" alt=""> Факультет дополнительного и профессионального образования
                             </a>
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Институт педагогики
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-12.png" alt=""> Институт педагогики
                             </a>
-                            <a href="#" class="home_facultet_list">
-                                <img class="home_facultet_list_img" src="images/emblem-f.png" alt=""> Институт физической культуры и спорта
+                            <a href="fac.php" class="home_facultet_list">
+                                <img class="home_facultet_list_img" src="images/fac/emblem-14.png" alt=""> Институт физической культуры и спорта
                             </a>
                         </div>
                     </div>
@@ -254,22 +254,22 @@
         <div class="row">
             <div class="col-md-3">
                 <div class="global_block">
-                    <a href="#"><img class="home_partner_img" src="images/201409191654467441.png" alt=""></a>
+                    <a href="#"><img class="home_partner_img" src="images/banner/mon.png" alt=""></a>
                 </div>
             </div>
             <div class="col-md-3">
                 <div class="global_block">
-                    <a href="#"><img class="home_partner_img" src="images/201409191654467441.png" alt=""></a>
+                    <a href="#"><img class="home_partner_img" src="images/banner/glova.png" alt=""></a>
                 </div>
             </div>
             <div class="col-md-3">
                 <div class="global_block">
-                    <a href="#"><img class="home_partner_img" src="images/201409191654467441.png" alt=""></a>
+                    <a href="#"><img class="home_partner_img" src="images/banner/mon.png" alt=""></a>
                 </div>
             </div>
             <div class="col-md-3">
                 <div class="global_block">
-                    <a href="#"><img class="home_partner_img" src="images/201409191654467441.png" alt=""></a>
+                    <a href="#"><img class="home_partner_img" src="images/banner/glova.png" alt=""></a>
                 </div>
             </div>
         </div>
@@ -282,58 +282,8 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.min.js" integrity="sha384-+YQ4JLhjyBLPDQt//I+STsc9iw4uQqACwlvpslubQzn4u2UU2UFM80nGisd026JF" crossorigin="anonymous"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
 
-    <script>
-        var slider_list = document.querySelectorAll('.home_slider_list .item_list');
-        var slider = document.querySelectorAll('.home_slider_main .item');
-        var currentSlide = -1;
-        //var slideInterval = addEventSliderList();
-        var slideInterval = nextSlide();
-        var slideInterval = setInterval(nextSlide, 3000);
-
-        function heightSliderList() {
-            $('.home_slider_list').height($('.home_slider_main').height());
-            //$('.home_aboutUniversity').css('min-height', $('.home_rector').height());
-            $('.home_aboutUniversity').height($('.home_rector').height());
-        }
-
-        function addEventSliderList() {
-            var list = document.getElementsByClassName('item_list');
-            for (var i = 0; i < list.length; i++) {
-                list[i].addEventListener('click', function() {
-
-                }, false);
-            }
-        }
-
-        function nextSlide() {
-            if (currentSlide != -1) {
-                slider_list[currentSlide].className = 'item_list';
-                slider[currentSlide].className = 'item';
-            }
-            currentSlide = (currentSlide + 1) % slider_list.length;
-            slider_list[currentSlide].className = 'item_list showing';
-            slider[currentSlide].className = 'item showing';
-
-            heightSliderList();
-        }
-
-        $('.global_hello_block .lang').eq(0).addClass('active').fadeIn(1000);
-        setInterval('blockAnimate();', 5000);
-
-        function blockAnimate() {
-            var length = $('.global_hello_block .lang').length - 1;
-            $('.global_hello_block .lang').each(function(index) {
-                if ($(this).hasClass('active') && index != length) {
-                    $(this).removeClass('active').fadeOut(1000).next('.lang').addClass('active').fadeIn(1000);
-                    return false;
-                } else if (index == length) {
-                    $(this).removeClass('active').fadeOut(1000);
-                    $('.global_hello_block .lang').eq(0).addClass('active').fadeIn(1000);
-                    return false;
-                }
-            });
-        };
-    </script>
+    <script src="js/slider_home.js"></script>
+    
 </body>
 
 </html>

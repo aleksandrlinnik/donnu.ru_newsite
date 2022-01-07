@@ -3,10 +3,10 @@
             <div class="row">
                 <div class="col-sm-10">
                     <div class="top_panel_menu">
-                        <a href="dkls">
+                        <a href="">
                             <i class="bi bi-bank"></i> Сведения об образовательной организации
                         </a>
-                        <a href="dkls">
+                        <a href="">
                             <i class="bi bi-newspaper"></i> Новости университета
                         </a>
                     </div>
@@ -14,27 +14,10 @@
                 <div class="col-sm-2 top_panel_funcion">
                     <a href=""><i class="bi bi-instagram"></i></a>
                     <div class="block"></div>
+                    <a data-toggle="modal" data-target="#Search_panel"><i class="funcion bi bi-search"></i></a>
                     <a><i class="funcion bi bi-eye-fill"></i></a>
                     <a data-toggle="modal" data-target="#Login_panel"><i class="funcion bi bi-person-fill"></i></a>
                     <a data-toggle="modal" data-target="#Lang_panel"><i class="funcion bi bi-globe2"></i></a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="modal fade" id="login" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="staticBackdropLabel">Modal title</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    ...
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    <button type="button" class="btn btn-primary">Understood</button>
                 </div>
             </div>
         </div>
@@ -46,7 +29,7 @@
                 <a class="navbar-brand" href="/">
                     <div class="menu_main_header">
                         <div class="menu_main_logo"></div>
-                        <div class="menu_main_name">Донецкий<br>национальный<br>университет</div>
+                        <div class="menu_main_name"><div>Донецкий<br>национальный<br>университет</div></div>
                     </div>
                 </a>
                 <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Переключатель навигации">
@@ -69,15 +52,30 @@
                         <li class="nav-item">
                             <a class="nav-link" href="#">Госзакупки</a>
                         </li>
-                        <li class="nav-item active">
+                        <li class="nav-item">
                             <a class="nav-link" href="#">Подразделения</a>
                         </li>
-                        <li class="nav-item active">
+                        <li class="nav-item">
                             <a class="nav-link" href="#">Студгородок</a>
                         </li>
                     </ul>
                 </div>
             </nav>
+        </div>
+    </div>
+
+    <div class="modal fade" id="Search_panel" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <form>
+                        <div class="form-group">
+                            <label for="Search">Введите текст для поиска</label>
+                            <input type="text" class="form-control" id="Search" aria-describedby="emailHelp">
+                        </div>
+                    </form>
+                </div>
+            </div>
         </div>
     </div>
 

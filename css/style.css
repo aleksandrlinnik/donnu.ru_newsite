@@ -73,6 +73,26 @@ body {
     font-size: 16px;
 }
 
+.error_code{
+    text-align: center;
+    font-size: 180px;
+    font-weight: bold;
+    line-height: 180px;
+    margin-bottom: 30px;
+}
+
+.error_title{
+    text-align: center;
+    font-size: 24px;
+}
+
+.error_btn{
+    width: 250px;
+    margin: 15px auto;
+    text-align: center;
+    display: block;
+}
+
 .top_panel {
     width: 100%;
     padding: 12px 0;
@@ -137,13 +157,89 @@ body {
 }
 
 .menu_main_name {
+    height: 100%;
     display: inline-block;
     word-wrap: break-word;
     text-transform: uppercase;
     vertical-align: top;
-    margin-top: 10px;
     color: var(--color_text_2);
     font-size: 18px;
+}
+
+.menu_main_name > div{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.breadcrumb_main{
+    background-color: var(--color_block_2);
+    font-size: 12px;
+    color: var(--color_text_3)!important;
+}
+
+.breadcrumb_main>.container>nav>ol{
+    background-color: var(--color_block_2);
+}
+
+.breadcrumb_main>.container>nav>ol>li>a{
+    color: var(--color_text_2)!important;
+}
+
+.breadcrumb_main>.container>nav>ol>li>a:hover{
+    color: var(--color_text_3)!important;
+    text-decoration: none;
+}
+
+.container_main_body{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    color: var(--color_text_1);
+    text-align: justify;
+}
+
+.big_menu{
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+}
+
+.big_menu>.container_big_menu{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 60px 0;
+    backdrop-filter: blur(5px);
+}
+
+.container_body_big_menu{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.container_body_big_menu > h1{
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.container_body_big_menu > .menu_block{
+    margin-top: 30px;
+}
+
+.container_body_big_menu > .menu_block > a{
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0);
+    margin: 0 15px;
+    transition: 0.2s;
+}
+
+.container_body_big_menu > .menu_block > a:hover{
+    border-bottom: 1px solid #fff;
+    transition: 0.2s;
 }
 
 .home_slider {
@@ -153,12 +249,12 @@ body {
     margin-bottom: 15px;
 }
 
-.home_slider_main>.item {
+.home_slider_main>a>.item {
     display: none;
     width: 100%;
 }
 
-.home_slider_main>.showing {
+.home_slider_main>a>.showing {
     display: block;
 }
 
@@ -457,7 +553,7 @@ body {
     text-decoration: none;
 }
 
-.footer_copyright {
+.footer_copyright, .footer_copyright>a {
     margin-top: 30px;
     color: var(--color_text_2);
     text-align: center;
